@@ -20,6 +20,8 @@ jobs:
       - name: Install Capacitor & sync Android
         run: |
           npm install
+          mkdir -p www
+          cp index.html www/index.html
           if [ ! -d "android" ]; then
             npx cap add android
           fi
